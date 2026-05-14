@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Портфолио-резюме</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="container header__inner">
+            <a href="#" class="logo" id="logo"></a>
+            <nav class="navigation" id="navigation"></nav>
+            <button class="burger-button" id="burgerButton" aria-label="Открыть меню">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <main id="pageContent"></main>
+
+    <footer class="footer">
+        <div class="container footer__inner">
+            <p>Создано с помощью нейросети: DeepSeek</p>
+            <p>Время выполнения: ~45 минут</p>
+            <p>JS-функционал: динамическая генерация контента, модальное окно обратной связи, бургер-меню</p>
+        </div>
+    </footer>
+
+    <div class="modal" id="contactModal">
+        <div class="modal__overlay"></div>
+        <div class="modal__body">
+            <button class="modal__close-button" id="modalCloseButton">&times;</button>
+            <h2 class="modal__title">Отправьте свой контакт</h2>
+            <form class="modal__form" id="contactForm">
+                <input type="text" name="name" placeholder="Ваше имя" required>
+                <input type="email" name="email" placeholder="Email" required>
+                <textarea name="message" rows="4" placeholder="Сообщение (необязательно)"></textarea>
+                <button type="submit" class="button button--primary">Отправить</button>
+            </form>
+            <p class="modal__success-message" id="successMessage" style="display: none;">Спасибо! Ваше сообщение готово к отправке.</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
